@@ -1,0 +1,130 @@
+# Copyright (C) 2026 Royal Technologies
+# Bengali translation for Royal Personal Finance plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Royal Personal Finance 26.12.01\n"
+"Report-Msgid-Bugs-To: https://github.com/Royal-Technologies/royal-personal-finance\n"
+"POT-Creation-Date: 2026-12-01 14:40+0600\n"
+"PO-Revision-Date: 2026-12-01 14:40+0600\n"
+"Last-Translator: Royal Technologies\n"
+"Language-Team: Bengali\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: royal-personal-finance\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Personal Finance"
+msgstr "পার্সোনাল ফাইন্যান্স"
+
+msgid "Dashboard"
+msgstr "ড্যাশবোর্ড"
+
+msgid "Contacts"
+msgstr "যোগাযোগ / কন্টাক্ট"
+
+msgid "Accounts"
+msgstr "একাউন্টস"
+
+msgid "Transactions"
+msgstr "লেনদেন"
+
+msgid "Qard Given"
+msgstr "কর্জে হাসানা প্রদান"
+
+msgid "Qard Taken"
+msgstr "কর্জে হাসানা গ্রহণ"
+
+msgid "Assets"
+msgstr "সম্পদ"
+
+msgid "Investments"
+msgstr "বিনিয়োগ"
+
+msgid "Commitments"
+msgstr "প্রতিশ্রুতি / কমিটমেন্ট"
+
+msgid "Zakat"
+msgstr "যাকাত"
+
+msgid "Reports"
+msgstr "রিপোর্ট"
+
+msgid "Settings"
+msgstr "সেটিংস"
+
+msgid "Liquid Balance"
+msgstr "নগদ ও ব্যাংক ব্যালেন্স"
+
+msgid "Period Income"
+msgstr "নির্বাচিত সময়ের আয়"
+
+msgid "Period Expense"
+msgstr "নির্বাচিত সময়ের ব্যয়"
+
+msgid "Qard Receivable"
+msgstr "পাওনা কর্জ"
+
+msgid "Qard Payable"
+msgstr "পরিশোধযোগ্য কর্জ"
+
+msgid "Overdue Qards"
+msgstr "মেয়াদোত্তীর্ণ কর্জ"
+
+msgid "Assets Value"
+msgstr "সম্পদের মূল্য"
+
+msgid "Investments Value"
+msgstr "বিনিয়োগের মূল্য"
+
+msgid "Net Worth"
+msgstr "নিট সম্পদ"
+
+msgid "Estimated Zakat (2.5%)"
+msgstr "আনুমানিক যাকাত (২.৫%)"
+
+msgid "Add New Contact"
+msgstr "নতুন কন্টাক্ট যোগ করুন"
+
+msgid "Add Account"
+msgstr "নতুন একাউন্ট যোগ করুন"
+
+msgid "Transfer Funds"
+msgstr "ফান্ড ট্রান্সফার"
+
+msgid "Add Transaction"
+msgstr "নতুন লেনদেন যোগ করুন"
+
+msgid "Add New Entry"
+msgstr "নতুন এন্ট্রি যোগ করুন"
+
+msgid "Record Payment"
+msgstr "পেমেন্ট রেকর্ড করুন"
+
+msgid "View Ledger"
+msgstr "লেজার দেখুন"
+
+msgid "PDF Statement"
+msgstr "পিডিএফ স্টেটমেন্ট"
+
+msgid "PDF Receipt"
+msgstr "পিডিএফ রসিদ"
+
+msgid "Pull Live Wealth"
+msgstr "লাইভ সম্পদ আনুন"
+
+msgid "Pay Zakat"
+msgstr "যাকাত পরিশোধ করুন"
+
+msgid "Generate Report"
+msgstr "রিপোর্ট তৈরি করুন"
+
+msgid "Download PDF"
+msgstr "পিডিএফ ডাউনলোড"
+
+msgid "Print Report"
+msgstr "রিপোর্ট প্রিন্ট করুন"
+
+msgid "Save All Settings"
+msgstr "সব সেটিংস সংরক্ষণ করুন"

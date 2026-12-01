@@ -1,0 +1,125 @@
+# Copyright (C) 2026 Royal Technologies
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Royal Personal Finance 26.12.01\n"
+"Report-Msgid-Bugs-To: https://github.com/Royal-Technologies/royal-personal-finance\n"
+"POT-Creation-Date: 2026-12-01 14:40+0600\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: royal-personal-finance\n"
+
+msgid "Personal Finance"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Contacts"
+msgstr ""
+
+msgid "Accounts"
+msgstr ""
+
+msgid "Transactions"
+msgstr ""
+
+msgid "Qard Given"
+msgstr ""
+
+msgid "Qard Taken"
+msgstr ""
+
+msgid "Assets"
+msgstr ""
+
+msgid "Investments"
+msgstr ""
+
+msgid "Commitments"
+msgstr ""
+
+msgid "Zakat"
+msgstr ""
+
+msgid "Reports"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Liquid Balance"
+msgstr ""
+
+msgid "Period Income"
+msgstr ""
+
+msgid "Period Expense"
+msgstr ""
+
+msgid "Qard Receivable"
+msgstr ""
+
+msgid "Qard Payable"
+msgstr ""
+
+msgid "Overdue Qards"
+msgstr ""
+
+msgid "Assets Value"
+msgstr ""
+
+msgid "Investments Value"
+msgstr ""
+
+msgid "Net Worth"
+msgstr ""
+
+msgid "Estimated Zakat (2.5%)"
+msgstr ""
+
+msgid "Add New Contact"
+msgstr ""
+
+msgid "Add Account"
+msgstr ""
+
+msgid "Transfer Funds"
+msgstr ""
+
+msgid "Add Transaction"
+msgstr ""
+
+msgid "Add New Entry"
+msgstr ""
+
+msgid "Record Payment"
+msgstr ""
+
+msgid "View Ledger"
+msgstr ""
+
+msgid "PDF Statement"
+msgstr ""
+
+msgid "PDF Receipt"
+msgstr ""
+
+msgid "Pull Live Wealth"
+msgstr ""
+
+msgid "Pay Zakat"
+msgstr ""
+
+msgid "Generate Report"
+msgstr ""
+
+msgid "Download PDF"
+msgstr ""
+
+msgid "Print Report"
+msgstr ""
+
+msgid "Save All Settings"
+msgstr ""

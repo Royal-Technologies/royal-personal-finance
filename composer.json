@@ -1,0 +1,24 @@
+{
+    "name": "royaltech/royal-personal-finance",
+    "description": "Free Personal & Islamic Finance Manager for WordPress (Qard Hasanah, Accounts, Cash Flow, Assets, Investments, Commitments & Zakat).",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Royal Technologies",
+            "email": "info@royaltechbd.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "dompdf/dompdf": "^3.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "RoyalPersonalFinance\\": "includes/"
+        }
+    },
+    "config": {
+        "autoloader-suffix": "RoyalPersonalFinance"
+    }
+}

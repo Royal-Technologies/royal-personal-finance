@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Personal Finance - Documentation</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --sidebar-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --primary-light: #eff6ff;
+            --border: #e2e8f0;
+            --sidebar-width: 300px;
+            --success: #10b981;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        body { display: flex; height: 100vh; background-color: var(--bg-color); color: var(--text-main); overflow: hidden; }
+
+        .sidebar { width: var(--sidebar-width); background: var(--sidebar-bg); border-right: 1px solid var(--border); display: flex; flex-direction: column; height: 100%; z-index: 10; }
+        .sidebar-header { padding: 18px 20px; border-bottom: 1px solid var(--border); text-align: center; background: #ffffff; }
+        .sidebar-header .brand-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 6px; }
+        .sidebar-header img.logo { max-width: 36px; max-height: 36px; border-radius: 8px; }
+        .sidebar-header h2 { font-size: 1.05rem; font-weight: 700; color: #0f172a; margin: 0; }
+        .sidebar-header .version-tag { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--primary-light); color: var(--primary); font-size: 11px; font-weight: 700; margin-top: 4px; }
+
+        .search-box { position: relative; margin-top: 12px; }
+        .search-box input { width: 100%; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; outline: none; font-size: 13px; background: #f8fafc; }
+        .search-box input:focus { border-color: var(--primary); background: #ffffff; }
+
+        .sidebar-content { flex: 1; overflow-y: auto; padding: 10px 0; }
+        .nav-group { margin-bottom: 8px; }
+        .nav-group-title { padding: 8px 18px; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: #64748b; font-weight: 700; }
+        .nav-items { list-style: none; }
+        .nav-item.hidden { display: none; }
+        .nav-link { display: block; padding: 8px 18px 8px 26px; color: #334155; text-decoration: none; font-size: 0.88rem; border-left: 3px solid transparent; transition: all 0.15s; }
+        .nav-link:hover { background: #f1f5f9; color: var(--primary); }
+        .nav-link.active { background: var(--primary-light); color: var(--primary); border-left-color: var(--primary); font-weight: 600; }
+
+        .main-content { flex: 1; overflow-y: auto; padding: 18px 28px 36px 28px; }
+        .top-nav-bar { display: flex; align-items: center; justify-content: space-between; max-width: 880px; margin: 0 auto 14px auto; padding: 10px 18px; background: #ffffff; border: 1px solid var(--border); border-radius: 10px; }
+        .top-nav-bar .breadcrumb { font-size: 0.84rem; color: #64748b; }
+        .top-nav-bar .meta-pills { display: flex; gap: 8px; }
+        .top-nav-bar .pill { padding: 3px 10px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; background: #f1f5f9; color: #475569; }
+        .top-nav-bar .pill.version { background: #dbeafe; color: #1d4ed8; }
+        .top-nav-bar .pill.free { background: #dcfce7; color: #166534; }
+
+        .content-container { max-width: 880px; margin: 0 auto; background: #ffffff; padding: 28px 34px; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04); }
+        .doc-section { display: none; }
+        .doc-section.active { display: block; }
+        .doc-section h1 { font-size: 1.65rem; margin-bottom: 10px; color: #0f172a; }
+        .doc-section h2 { font-size: 1.15rem; margin: 22px 0 8px; color: #1e3a8a; }
+        .doc-section p { line-height: 1.65; color: #334155; margin-bottom: 12px; }
+        .doc-section ul, .doc-section ol { margin: 8px 0 14px 22px; color: #334155; line-height: 1.65; }
+        .badge-free { display: inline-block; padding: 3px 10px; border-radius: 999px; background: #dcfce7; color: #166534; font-size: 11px; font-weight: 700; margin-bottom: 10px; }
+        code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.88em; color: #0f172a; }
+        @media (max-width: 820px) {
+            body { flex-direction: column; height: auto; overflow: auto; }
+            .sidebar { width: 100%; height: auto; border-right: none; border-bottom: 1px solid var(--border); }
+        }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="brand-row">
+                <img src="../assets/images/royal-personal-finance-icon-128x128.png" alt="Logo" class="logo">
+                <h2>Royal Personal Finance</h2>
+            </div>
+            <span class="version-tag">v26.12.01</span>
+            <div class="search-box">
+                <input type="text" id="docSearch" placeholder="Search documentation...">
+            </div>
+        </div>
+        <div class="sidebar-content">
+            <div class="nav-group">
+                <div class="nav-group-title">Getting Started</div>
+                <ul class="nav-items">
+                    <li class="nav-item"><a href="#overview" class="nav-link active">Overview</a></li>
+                    <li class="nav-item"><a href="#installation" class="nav-link">Installation &amp; Setup</a></li>
+                    <li class="nav-item"><a href="#modules" class="nav-link">Modular Toggles &amp; Modes</a></li>
+                </ul>
+            </div>
+            <div class="nav-group">
+                <div class="nav-group-title">Core Finance Modules</div>
+                <ul class="nav-items">
+                    <li class="nav-item"><a href="#dashboard" class="nav-link">Live Dashboard &amp; Widget</a></li>
+                    <li class="nav-item"><a href="#contacts" class="nav-link">Contacts &amp; Party Ledger</a></li>
+                    <li class="nav-item"><a href="#accounts" class="nav-link">Accounts &amp; Transfers</a></li>
+                    <li class="nav-item"><a href="#transactions" class="nav-link">Transactions (Income/Expense)</a></li>
+                    <li class="nav-item"><a href="#qard" class="nav-link">Qard Hasanah (Loans)</a></li>
+                    <li class="nav-item"><a href="#assets-investments" class="nav-link">Assets &amp; Investments</a></li>
+                    <li class="nav-item"><a href="#commitments" class="nav-link">Commitments &amp; Due Alerts</a></li>
+                    <li class="nav-item"><a href="#zakat" class="nav-link">Smart Zakat Calculator</a></li>
+                </ul>
+            </div>
+            <div class="nav-group">
+                <div class="nav-group-title">Reports, Migration &amp; Updates</div>
+                <ul class="nav-items">
+                    <li class="nav-item"><a href="#reports" class="nav-link">Reports, PDF &amp; CSV Export</a></li>
+                    <li class="nav-item"><a href="#migration" class="nav-link">Import from Royal My Finance</a></li>
+                    <li class="nav-item"><a href="#updates" class="nav-link">GitHub Auto-Updates</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="top-nav-bar">
+            <div class="breadcrumb">Royal Personal Finance &rsaquo; <span id="currentCrumb">Overview</span></div>
+            <div class="meta-pills">
+                <span class="pill free">100% Free</span>
+                <span class="pill version">v26.12.01</span>
+            </div>
+        </div>
+
+        <div class="content-container">
+            <section class="doc-section active" id="overview">
+                <span class="badge-free">Free &amp; Open Source</span>
+                <h1>Royal Personal Finance Overview</h1>
+                <p><strong>Royal Personal Finance</strong> is a complete, privacy-first Personal &amp; Islamic Finance Manager built for WordPress. It combines fast Qard Hasanah (interest-free loan) tracking with full personal ERP capabilities including accounts, income/expense cash flow, party ledgers, assets, investments, financial commitments, Zakat calculation, and PDF/CSV reporting.</p>
+                <h2>Key Highlights</h2>
+                <ul>
+                    <li>All financial data stays securely inside your own WordPress MySQL database using dedicated normalized tables.</li>
+                    <li>Enable only Qard Hasanah for a lightweight loan tracker or keep all modules active as a complete Personal Finance ERP.</li>
+                    <li>Automatic WordPress updates directly from <code>Royal-Technologies/royal-personal-finance</code> on GitHub.</li>
+                </ul>
+            </section>
+
+            <section class="doc-section" id="installation">
+                <span class="badge-free">Setup Guide</span>
+                <h1>Installation &amp; Setup</h1>
+                <ol>
+                    <li>Download <code>royal-personal-finance.zip</code> from GitHub Releases or clone into <code>wp-content/plugins/royal-personal-finance</code>.</li>
+                    <li>Activate the plugin from <strong>WordPress Admin &rarr; Plugins</strong>.</li>
+                    <li>Database tables and a default <em>Cash in Hand</em> account are created automatically upon activation.</li>
+                    <li>Go to <strong>Personal Finance &rarr; Settings</strong> to set your currency symbol, menu name, active modules, and theme colors.</li>
+                </ol>
+            </section>
+
+            <section class="doc-section" id="modules">
+                <span class="badge-free">Modular Controls</span>
+                <h1>Modular Toggles &amp; Operating Modes</h1>
+                <p>Under <strong>Settings &rarr; General &amp; Modules</strong>, you can tailor the plugin to your exact workflow:</p>
+                <ul>
+                    <li><strong>Qard Operating Mode:</strong> Show <em>Both (Given &amp; Taken)</em>, <em>Only Given</em>, or <em>Only Taken</em>.</li>
+                    <li><strong>Active Modules:</strong> Toggle Accounts, Transactions, Qard Hasanah, Assets, Investments, Commitments, or Zakat individually.</li>
+                    <li><strong>Custom Labels &amp; Menu Name:</strong> Rename the top-level WordPress menu (e.g. <em>My Finance</em>, <em>Hisab</em>) and Qard labels.</li>
+                </ul>
+            </section>
+
+            <section class="doc-section" id="dashboard">
+                <span class="badge-free">Analytics</span>
+                <h1>Live Dashboard &amp; WP Admin Widget</h1>
+                <p>The dashboard aggregates live balances across all active modules with a date-range filter and Chart.js visualizations for Income vs Expense and Qard Given vs Taken trends. Upcoming due Qards and Commitments within 14 days appear automatically alongside active account balances and recent transactions.</p>
+                <p>A summary widget is also added to the main WordPress Dashboard screen (<code>wp-admin/index.php</code>) for quick at-a-glance monitoring.</p>
+            </section>
+
+            <section class="doc-section" id="contacts">
+                <span class="badge-free">CRM &amp; Ledgers</span>
+                <h1>Contacts &amp; Party Ledger</h1>
+                <p>Create unified profiles for people or companies (borrowers, lenders, family, investors, suppliers). Each contact automatically computes <strong>Receivable</strong>, <strong>Payable</strong>, and <strong>Net Balance</strong>.</p>
+                <p>Click <strong>Actions &rarr; View Ledger</strong> to inspect a chronological running-balance statement or <strong>PDF Statement</strong> to download a formatted PDF via Dompdf.</p>
+            </section>
+
+            <section class="doc-section" id="accounts">
+                <span class="badge-free">Liquidity</span>
+                <h1>Accounts &amp; Account Transfers</h1>
+                <p>Manage Cash, Bank Accounts, Mobile Banking (bKash/Nagad/Rocket), Digital Wallets, and Credit Cards. Use <strong>Transfer Funds</strong> to move money cleanly between accounts inside an atomic database transaction.</p>
+            </section>
+
+            <section class="doc-section" id="transactions">
+                <span class="badge-free">Unified Engine</span>
+                <h1>Transactions (Income, Expense &amp; Transfer)</h1>
+                <p>Every Income, Expense, Transfer, Qard payment, and Zakat disbursement generates a voucher number (<code>VOU-YYYYMMDD-XXXX</code>) and atomically updates the linked account balances. Deleting a transaction safely reverses its balance adjustments.</p>
+            </section>
+
+            <section class="doc-section" id="qard">
+                <span class="badge-free">Islamic Finance</span>
+                <h1>Qard Hasanah (Interest-Free Loans)</h1>
+                <ul>
+                    <li><strong>Given &amp; Taken:</strong> Separate pages respect your custom labels and operating mode.</li>
+                    <li><strong>Partial &amp; Full Payments:</strong> Click <strong>Actions &rarr; Record Payment</strong> to log installments; remaining balance recalculates automatically and switches status to <em>Paid</em> once settled.</li>
+                    <li><strong>Account Auto-Sync:</strong> Optionally link an Account when issuing a Qard or recording a repayment so cash/bank balances stay accurate.</li>
+                    <li><strong>Overdue &amp; Forgive:</strong> Past-due active entries automatically flag as <em>Overdue</em>. Lenders can mark a Qard as <em>Forgiven</em> (waived as Sadaqah).</li>
+                    <li><strong>PDF Receipts:</strong> Download an itemized Qard Statement &amp; Receipt PDF anytime.</li>
+                </ul>
+            </section>
+
+            <section class="doc-section" id="assets-investments">
+                <span class="badge-free">Wealth Tracking</span>
+                <h1>Assets &amp; Investments</h1>
+                <p>Record real estate, land, vehicles, gold, silver, business stock, Mudarabah ventures, stocks, mutual funds, or Sukuk. Assets and investments compute unrealized gains and ROI (%) automatically and include an <strong>Include in Zakat Calculation</strong> toggle.</p>
+            </section>
+
+            <section class="doc-section" id="commitments">
+                <span class="badge-free">Planning</span>
+                <h1>Commitments &amp; Due Alerts</h1>
+                <p>Log upcoming bills, rent, installments, salary obligations, or charity pledges with priority levels and due dates. Pending items due within 14 days surface on your Finance Dashboard.</p>
+            </section>
+
+            <section class="doc-section" id="zakat">
+                <span class="badge-free">Zakat 2.5%</span>
+                <h1>Smart Zakat Calculator</h1>
+                <p>Click <strong>Pull Live Wealth</strong> inside the Zakat Calculator modal to automatically aggregate your active account balances, Zakat-applicable assets, Zakat-applicable investments, and recoverable Qard receivables, minus Qard payables.</p>
+                <p>Use the built-in <strong>Gold (87.48g) / Silver (612.36g)</strong> price-per-gram helper to determine the Nisab threshold, compute 2.5% Zakat, save annual records, and record Zakat disbursements directly against an account.</p>
+            </section>
+
+            <section class="doc-section" id="reports">
+                <span class="badge-free">Reporting</span>
+                <h1>Reports, Print, CSV &amp; PDF Export</h1>
+                <p>Generate 8 full reports under <strong>Personal Finance &rarr; Reports</strong>: Income vs Expense Cash Flow, Personal Net Worth Balance Sheet, Account Balances, Qard Hasanah Summary &amp; Aging, Contact Party Ledger, Asset Register, Investment ROI, and Zakat History. Export any report to <strong>PDF</strong>, print cleanly, or download spreadsheet-safe <strong>CSV</strong> backups.</p>
+            </section>
+
+            <section class="doc-section" id="migration">
+                <span class="badge-free">Migration Tool</span>
+                <h1>Import Data from Royal My Finance</h1>
+                <p>If you previously installed <em>Royal My Finance</em>, visit <strong>Personal Finance &rarr; Settings &rarr; Data &amp; Updates</strong>. When legacy <code>royalmyfinance_*</code> tables are detected, a one-click import button copies Contacts, Accounts, Qards, Assets, Investments, Commitments, Zakat, and Transactions cleanly without modifying old tables.</p>
+            </section>
+
+            <section class="doc-section" id="updates">
+                <span class="badge-free">Auto-Updates</span>
+                <h1>GitHub Auto-Updates</h1>
+                <p>This plugin connects natively to <code>https://github.com/Royal-Technologies/royal-personal-finance</code> via <code>includes/updater.php</code>. WordPress checks <code>royal-personal-finance.json</code> for new releases, shows rich changelog notes in <strong>View Details</strong>, and updates automatically from GitHub Releases.</p>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            const links = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('.doc-section');
+            const crumb = document.getElementById('currentCrumb');
+            const search = document.getElementById('docSearch');
+
+            function showSection(id, label) {
+                sections.forEach(s => s.classList.toggle('active', s.id === id));
+                links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+                if (crumb && label) crumb.textContent = label;
+            }
+
+            links.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const id = this.getAttribute('href').replace('#', '');
+                    showSection(id, this.textContent.trim());
+                });
+            });
+
+            if (search) {
+                search.addEventListener('input', function () {
+                    const q = this.value.toLowerCase().trim();
+                    document.querySelectorAll('.nav-item').forEach(item => {
+                        const text = item.textContent.toLowerCase();
+                        const href = item.querySelector('a').getAttribute('href').replace('#', '');
+                        const secText = (document.getElementById(href)?.textContent || '').toLowerCase();
+                        item.classList.toggle('hidden', q !== '' && !text.includes(q) && !secText.includes(q));
+                    });
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+    "version": "26.12.01",
+    "homepage": "https://github.com/Royal-Technologies/royal-personal-finance",
+    "download_url": "https://github.com/Royal-Technologies/royal-personal-finance/releases/latest/download/royal-personal-finance.zip",
+    "requires": "6.0",
+    "tested": "6.7",
+    "requires_php": "7.4",
+    "last_updated": "2026-12-01",
+    "banners": {
+        "low": "https://raw.githubusercontent.com/Royal-Technologies/royal-personal-finance/main/assets/images/royal-personal-finance-772x250.jpg",
+        "high": "https://raw.githubusercontent.com/Royal-Technologies/royal-personal-finance/main/assets/images/royal-personal-finance-1544x500.jpg"
+    },
+    "icons": {
+        "1x": "https://raw.githubusercontent.com/Royal-Technologies/royal-personal-finance/main/assets/images/royal-personal-finance-icon-128x128.png",
+        "2x": "https://raw.githubusercontent.com/Royal-Technologies/royal-personal-finance/main/assets/images/royal-personal-finance-icon-256x256.png"
+    },
+    "sections": {
+        "description": "<p><strong>Royal Personal Finance</strong> is a 100% free, open-source Personal &amp; Islamic Finance Manager for WordPress by Royal Technologies. It unifies Qard Hasanah (interest-free loan) tracking with partial payments, Cash/Bank/Mobile Banking accounts, Income &amp; Expense cash flow, Contact Party Ledgers, Assets, Investments, Commitments, an automatic 2.5% Zakat calculator, and PDF/CSV reports.</p>",
+        "installation": "<ol><li>Download <code>royal-personal-finance.zip</code> from <a href=\"https://github.com/Royal-Technologies/royal-personal-finance/releases\" target=\"_blank\">GitHub Releases</a>.</li><li>Go to <strong>WordPress Admin &rarr; Plugins &rarr; Add New &rarr; Upload Plugin</strong> and upload the zip file.</li><li>Activate the plugin and customize active modules, currency, and labels under <strong>Personal Finance &rarr; Settings</strong>.</li></ol>",
+        "changelog": "<ul>\n\t<li><strong>26.12.01</strong> (2026-12-01)<ul>\n\t\t<li><strong>Feature:</strong> Unified Personal &amp; Islamic Finance ERP merging all modules from Royal My Finance into Royal Personal Finance (Accounts, Income/Expense/Transfer Transactions, Qard Hasanah with partial payments &amp; account sync, Contact Ledgers, Assets, Investments, Commitments, and Live-Wealth Zakat Calculator).</li>\n\t\t<li><strong>Feature:</strong> Added native GitHub Releases auto-updater (<code>includes/updater.php</code> &amp; <code>royal-personal-finance.json</code>), bundled branding icons/banners, in-plugin documentation (<code>docs/index.html</code>), and automated GitHub Actions release packaging (<code>.github/workflows/release.yml</code>).</li>\n\t\t<li><strong>Feature:</strong> Implemented full Reports suite (Income vs Expense, Net Worth Balance Sheet, Account Balances, Qard Aging, Contact Ledger, Asset Valuation, Investment ROI, Zakat History) with Print, CSV export, and Dompdf PDF statements/receipts.</li>\n\t\t<li><strong>Improvement:</strong> Added modular feature toggles, optional one-click data importer from legacy Royal My Finance tables, Bengali (<code>bn_BD</code>) translations, and hardened nonce/capability/prepared-SQL security across all endpoints.</li>\n\t</ul></li>\n</ul>"
+    }
+}
