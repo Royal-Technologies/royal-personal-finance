@@ -238,20 +238,102 @@ function rpf_settings_page() {
 
             <!-- About Tab -->
             <div id="tab-about" class="rpf-tab-content">
-                <div style="text-align: center; padding: 30px 20px;">
-                    <img src="<?php echo esc_url(RPF_ASSETS_URL . 'images/logo.png'); ?>" alt="Royal Personal Finance" style="max-width: 128px; margin-bottom: 16px;">
-                    <h2><?php echo esc_html($general['soft_name']); ?></h2>
-                    <p><strong><?php esc_html_e('Version:', 'royal-personal-finance'); ?></strong> <?php echo esc_html(RPF_VERSION); ?></p>
-                    <p><?php esc_html_e('A free Personal & Islamic Finance Manager for WordPress.', 'royal-personal-finance'); ?></p>
-                    <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid #e2e8f0; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-                        <a href="https://github.com/Royal-Technologies/royal-personal-finance" target="_blank" class="button button-primary"><?php esc_html_e('GitHub Repository', 'royal-personal-finance'); ?></a>
-                        <a href="<?php echo esc_url(RPF_PLUGIN_URL . 'docs/index.html'); ?>" target="_blank" class="button"><?php esc_html_e('User Documentation', 'royal-personal-finance'); ?></a>
-                        <a href="https://www.royaltechbd.com" target="_blank" class="button"><?php esc_html_e('Royal Technologies', 'royal-personal-finance'); ?></a>
+                <div class="rpf-about-wrap">
+                    <div class="rpf-about-hero">
+                        <div class="rpf-about-hero-left">
+                            <img src="<?php echo esc_url(RPF_ASSETS_URL . 'images/logo.png'); ?>" alt="Royal Personal Finance" class="rpf-about-logo">
+                            <div>
+                                <h2><?php echo esc_html($general['soft_name']); ?></h2>
+                                <p><?php esc_html_e('Complete Personal & Islamic Finance Manager for WordPress — Qard Hasanah, Accounts, Cash Flow, Party Ledgers, Assets, Investments, Commitments & Smart Zakat.', 'royal-personal-finance'); ?></p>
+                                <div class="rpf-about-pills">
+                                    <span class="rpf-about-pill ver"><?php echo esc_html('v' . RPF_VERSION); ?></span>
+                                    <span class="rpf-about-pill free"><?php esc_html_e('100% Free & GPLv2+', 'royal-personal-finance'); ?></span>
+                                    <span class="rpf-about-pill brand">Royal Technologies</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rpf-about-grid">
+                        <div class="rpf-about-panel">
+                            <h3><span class="dashicons dashicons-building"></span> <?php esc_html_e('Developer & Contact Information', 'royal-personal-finance'); ?></h3>
+                            <div class="rpf-contact-list">
+                                <div class="rpf-contact-item">
+                                    <div class="rpf-contact-icon"><span class="dashicons dashicons-awards"></span></div>
+                                    <div class="rpf-contact-meta">
+                                        <small><?php esc_html_e('Company', 'royal-personal-finance'); ?></small>
+                                        <strong>Royal Technologies</strong>
+                                    </div>
+                                </div>
+                                <div class="rpf-contact-item">
+                                    <div class="rpf-contact-icon"><span class="dashicons dashicons-location"></span></div>
+                                    <div class="rpf-contact-meta">
+                                        <small><?php esc_html_e('Address', 'royal-personal-finance'); ?></small>
+                                        <strong>D - 408, Housing Estate, Kushtia -7000</strong>
+                                    </div>
+                                </div>
+                                <div class="rpf-contact-item">
+                                    <div class="rpf-contact-icon"><span class="dashicons dashicons-email-alt"></span></div>
+                                    <div class="rpf-contact-meta">
+                                        <small><?php esc_html_e('Email', 'royal-personal-finance'); ?></small>
+                                        <a href="mailto:info@royaltechbd.com">info@royaltechbd.com</a>
+                                    </div>
+                                </div>
+                                <div class="rpf-contact-item">
+                                    <div class="rpf-contact-icon"><span class="dashicons dashicons-admin-site-alt3"></span></div>
+                                    <div class="rpf-contact-meta">
+                                        <small><?php esc_html_e('Website', 'royal-personal-finance'); ?></small>
+                                        <a href="https://www.royaltechbd.com" target="_blank" rel="noopener noreferrer">https://www.royaltechbd.com</a>
+                                    </div>
+                                </div>
+                                <div class="rpf-contact-item">
+                                    <div class="rpf-contact-icon"><span class="dashicons dashicons-phone"></span></div>
+                                    <div class="rpf-contact-meta">
+                                        <small><?php esc_html_e('Phone', 'royal-personal-finance'); ?></small>
+                                        <a href="tel:01552333272">01552333272</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rpf-about-panel">
+                            <h3><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e('Plugin Capabilities', 'royal-personal-finance'); ?></h3>
+                            <div class="rpf-about-highlights">
+                                <div class="rpf-highlight-box">
+                                    <strong><?php esc_html_e('Qard Hasanah & Party Ledgers', 'royal-personal-finance'); ?></strong>
+                                    <span><?php esc_html_e('Partial repayments, automatic overdue alerts, Sadaqah forgiveness & PDF statements.', 'royal-personal-finance'); ?></span>
+                                </div>
+                                <div class="rpf-highlight-box" style="border-left-color:#10b981;">
+                                    <strong><?php esc_html_e('Accounts & Cash Flow Engine', 'royal-personal-finance'); ?></strong>
+                                    <span><?php esc_html_e('Track Cash, Bank, Mobile Wallets, Income, Expenses & Account-to-Account Transfers.', 'royal-personal-finance'); ?></span>
+                                </div>
+                                <div class="rpf-highlight-box" style="border-left-color:#f59e0b;">
+                                    <strong><?php esc_html_e('Smart 2.5% Zakat & Net Worth', 'royal-personal-finance'); ?></strong>
+                                    <span><?php esc_html_e('Pull live balances, zakatable assets & investments with Gold/Silver Nisab helper.', 'royal-personal-finance'); ?></span>
+                                </div>
+                                <div class="rpf-highlight-box" style="border-left-color:#7c3aed;">
+                                    <strong><?php esc_html_e('Reports, PDF, CSV & Auto-Updates', 'royal-personal-finance'); ?></strong>
+                                    <span><?php esc_html_e('8 complete reports, Dompdf PDF receipts & native GitHub Releases updates.', 'royal-personal-finance'); ?></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rpf-about-actions">
+                        <a href="https://github.com/Royal-Technologies/royal-personal-finance" target="_blank" rel="noopener noreferrer" class="button button-primary button-large rpf-btn-primary">
+                            <span class="dashicons dashicons-external" style="margin-top:4px;"></span> <?php esc_html_e('GitHub Repository', 'royal-personal-finance'); ?>
+                        </a>
+                        <a href="<?php echo esc_url(RPF_PLUGIN_URL . 'docs/index.html'); ?>" target="_blank" class="button button-large">
+                            <span class="dashicons dashicons-book-alt" style="margin-top:4px;"></span> <?php esc_html_e('User Documentation', 'royal-personal-finance'); ?>
+                        </a>
+                        <a href="https://www.royaltechbd.com" target="_blank" rel="noopener noreferrer" class="button button-large">
+                            <span class="dashicons dashicons-admin-home" style="margin-top:4px;"></span> <?php esc_html_e('Visit Website', 'royal-personal-finance'); ?>
+                        </a>
                     </div>
                 </div>
             </div>
 
-            <p class="submit" style="padding-left: 4px; margin-top: 18px;">
+            <p class="submit rpf-settings-submit-bar" style="padding-left: 4px; margin-top: 18px;">
                 <input type="submit" name="rpf_save_settings" class="button button-primary button-large rpf-btn-primary" value="<?php esc_attr_e('Save All Settings', 'royal-personal-finance'); ?>">
             </p>
         </form>

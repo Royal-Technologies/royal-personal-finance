@@ -8,6 +8,7 @@ jQuery(document).ready(function ($) {
         $('.rpf-tab-content').removeClass('active');
         $(this).addClass('active');
         $('#tab-' + tabId).addClass('active');
+        $('.rpf-settings-submit-bar').toggle(tabId !== 'about');
     });
 
     // Optional Legacy Royal My Finance Import
