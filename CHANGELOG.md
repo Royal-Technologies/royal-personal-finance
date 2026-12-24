@@ -1,5 +1,9 @@
 # Changelog
 
+## [26.12.24] - 2026-12-24
+### Improved
+- Updated About page to use the centralized Royal Hub Showcase client with 24h caching, offline fallback, live stats (`26+` plugins, `13+` Laravel suites), promo banner support, and updated brand hero layout.
+
 All notable changes to **Royal Personal Finance** are documented in this file.
 
 ## [26.12.01] - 2026-12-01

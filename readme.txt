@@ -5,7 +5,7 @@ Tags: personal finance, islamic finance, qard hasanah, zakat calculator, expense
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 26.12.01
+Stable tag: 26.12.24
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -48,6 +48,9 @@ Yes. Under **Personal Finance -> Settings -> General & Modules**, uncheck any mo
 Yes. If legacy `royalmyfinance_*` tables exist on your database, an **Import Records from Royal My Finance** button appears automatically under **Settings -> Data & Updates**.
 
 == Changelog ==
+
+= 26.12.24 =
+* Improvement: Updated About page to use the centralized Royal Hub Showcase client with 24h caching, offline fallback, live stats (26+ plugins, 13+ Laravel suites), promo banner support, and updated brand hero layout.
 
 = 26.12.01 =
 * Feature: Merged Royal My Finance and Royal Personal Finance into a single unified free Personal & Islamic Finance ERP plugin (`royal-personal-finance`).

@@ -3,7 +3,7 @@
 Plugin Name: Royal Personal Finance
 Plugin URI: https://github.com/Royal-Technologies/royal-personal-finance
 Description: Free Personal & Islamic Finance Manager for WordPress — Qard Hasanah (interest-free loans), Accounts, Income & Expenses, Party Ledger, Assets, Investments, Commitments, Zakat Calculator, and PDF/CSV Reports.
-Version: 26.12.01
+Version: 26.12.24
 Author: Royal Technologies
 Author URI: https://www.royaltechbd.com
 License: GPLv2 or later
